@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Misha.Web — Розробка сайтів</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui, sans-serif; }
+    body { background: #090d16; color: #f8fafc; line-height: 1.5; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 18px 8%; background: #0d1322; border-bottom: 1px solid #1e293b; position: sticky; top: 0; }
+    .logo { font-size: 22px; font-weight: 800; }
+    .logo span { color: #38bdf8; }
+    .nav-btn { background: #38bdf8; color: #090d16; padding: 9px 20px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .hero { text-align: center; padding: 90px 8% 70px; background: radial-gradient(circle at top, #172554, #090d16 65%); }
+    .tag { display: inline-block; background: rgba(56, 189, 248, 0.14); color: #38bdf8; padding: 5px 14px; border-radius: 20px; font-size: 13px; margin-bottom: 18px; }
+    .hero h1 { font-size: 44px; max-width: 760px; margin: 0 auto 18px; line-height: 1.2; }
+    .hero h1 span { color: #38bdf8; }
+    .hero p { color: #94a3b8; font-size: 17px; max-width: 580px; margin: 0 auto 30px; }
+    .btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn-main { background: #38bdf8; color: #090d16; padding: 14px 28px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+    .btn-alt { background: #1e293b; color: #fff; padding: 14px 28px; border-radius: 10px; text-decoration: none; border: 1px solid #334155; }
+    .services { padding: 70px 8%; }
+    .title { text-align: center; font-size: 32px; margin-bottom: 10px; }
+    .sub { text-align: center; color: #94a3b8; margin-bottom: 45px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+    .card { background: #111827; border: 1px solid #1f2937; padding: 28px; border-radius: 14px; }
+    .card h3 { font-size: 20px; margin-bottom: 10px; }
+    .card p { color: #94a3b8; font-size: 14px; margin-bottom: 16px; }
+    .price { font-size: 22px; font-weight: 800; color: #38bdf8; }
+    .order { padding: 70px 8%; background: #0d1322; text-align: center; }
+    .box { max-width: 480px; margin: 0 auto; background: #1e293b; padding: 30px; border-radius: 14px; }
+    input, textarea { width: 100%; padding: 13px; margin-bottom: 14px; background: #090d16; border: 1px solid #334155; border-radius: 8px; color: #fff; font-size: 15px; }
+    .err { color: #f87171; font-size: 13px; text-align: left; margin: -8px 0 12px; display: none; }
+    .ok { color: #4ade80; font-size: 14px; margin-top: 14px; display: none; font-weight: 600; }
+    button { width: 100%; padding: 14px; background: #38bdf8; color: #090d16; border: none; border-radius: 8px; font-size: 16px; font-weight: 700; cursor: pointer; }
+    .tg { display: inline-block; margin-top: 16px; color: #38bdf8; text-decoration: none; font-size: 14px; }
+    footer { text-align: center; padding: 22px; color: #64748b; font-size: 13px; border-top: 1px solid #1e293b; }
+    @media (max-width: 600px) { .hero h1 { font-size: 30px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Misha<span>.Web</span></div>
+    <a href="#order" class="nav-btn">Замовити сайт</a>
+  </header>
+
+  <section class="hero">
+    <div class="tag">⚡ Запуск за 1–2 дні без передоплати</div>
+    <h1>Сучасні сайти, які <span>приводять клієнтів</span></h1>
+    <p>Адаптація під телефон, чистий код і запуск за 1–2 дні. Оплата лише після демонстрації готового результату.</p>
+    <div class="btns">
+      <a href="#order" class="btn-main">Залишити заявку</a>
+      <a href="#services" class="btn-alt">Ціни та послуги</a>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <h2 class="title">Послуги та вартість</h2>
+    <p class="sub">Прозорі умови для старту вашого бізнесу</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Сайт-візитка</h3>
+        <p>Компактний сайт для спеціалістів: опис послуг, прайс та кнопки швидкого зв'язку.</p>
+        <div class="price">від 500 грн</div>
+      </div>
+      <div class="card">
+        <h3>Лендінг (Landing Page)</h3>
+        <p>Продаюча сторінка під товар або послугу з адаптацією під смартфони та формою заявки.</p>
+        <div class="price">від 1 200 грн</div>
+      </div>
+      <div class="card">
+        <h3>Доробка та правки</h3>
+        <p>Виправлення багів верстки, адаптація під телефон та оновлення блоків на сайті.</p>
+        <div class="price">від 300 грн</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <h2 class="title">Обговоримо проєкт?</h2>
+    <p class="sub">Заповніть форму — відповім протягом 15 хвилин</p>
+    <div class="box">
+      <form id="leadForm" onsubmit="sendLead(event)">
+        <input type="text" id="name" placeholder="Ваше ім'я" required>
+        <input type="tel" id="phone" placeholder="Телефон (наприклад: 066 123 45 67)" required>
+        <div class="err" id="phoneErr">❌ Введіть 10 цифр номера (наприклад: 066 123 45 67)</div>
+        <textarea id="task" rows="4" placeholder="Який сайт вам потрібен?" required></textarea>
+        <button type="submit" id="sendBtn">Відправити заявку</button>
+        <div class="ok" id="okMsg">✅ Заявку відправлено в Telegram!</div>
+      </form>
+      <a href="tg://resolve?domain=misha_webdev26" class="tg">Написати напряму в Telegram (@misha_webdev26) →</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Misha.Web — Розробка сайтів під ключ</footer>
+
+  <script>
+    async function sendLead(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const phone = document.getElementById('phone');
+      const task = document.getElementById('task').value;
+      const err = document.getElementById('phoneErr');
+      const ok = document.getElementById('okMsg');
+      const btn = document.getElementById('sendBtn');
+
+      const digits = phone.value.replace(/\D/g, '');
+      const valid = (digits.length === 10 && digits.startsWith('0')) || (digits.length === 12 && digits.startsWith('380'));
+
+      if (!valid) {
+        err.style.display = 'block';
+        phone.style.borderColor = '#f87171';
+        return;
+      }
+
+      err.style.display = 'none';
+      phone.style.borderColor = '#334155';
+      btn.textContent = 'Відправка...';
+      btn.disabled = true;
+
+      try {
+        const res = await fetch('/.netlify/functions/telegram', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, phone: phone.value, task })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          ok.style.display = 'block';
+          e.target.reset();
+        } else {
+          alert('Помилка бота. Перевірте налаштування.');
+        }
+      } catch (e) {
+        alert('Помилка з’єднання з сервером.');
+      } finally {
+        btn.textContent = 'Відправити заявку';
+        btn.disabled = false;
+      }
+    }
+  </script>
+</body>
+</html>
