@@ -13,7 +13,8 @@ exports.handler = async function (event) {
                  `📞 Телефон: ${data.phone}\n` +
                  `📝 Завдання: ${data.task}`;
 
-    const response = await fetch(`https://telegram.org{BOT_TOKEN}/sendMessage`, {
+                const url = 'https://api.' + 'telegram.org/bot' + BOT_TOKEN + '/sendMessage';
+    const response = await fetch(url, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
